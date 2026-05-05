@@ -1,0 +1,120 @@
+{
+  "output_dir": "C:/Users/LumiTree/.openclaw/workspace/output/manju_ai_vs_math_v2",
+  "merge_output": "final.mp4",
+  "neg_prompt": "low quality, worst quality, blurry, distorted, deformed, jitter, flickering, watermark, text, logo, ugly, bad anatomy, extra limbs, mutated hands, disfigured, nsfw, unnatural, text on screen, letters, words, captions",
+  "character_desc": "1boy, Chinese male 22 years old, short black hair with slight side part, black-rimmed glasses, slim build, fair skin, wearing a dark grey hoodie over a white T-shirt, math grad student",
+  "shots": [
+    {
+      "scene": "S01_lab_working",
+      "seed": 500,
+      "frames": 289,
+      "fps": 24,
+      "t2i_prompt": "empty university lab late at night, large whiteboard covered in dense mathematical equations and diagrams, desk with laptop and coffee mug and scattered papers, warm desk lamp glow contrasting with cool overhead fluorescent light, bookshelf, quiet atmosphere, realistic cinematic interior photography",
+      "i2v_prompt": "Medium shot of him standing at the whiteboard. He writes a long equation with white chalk, stops, leans back to look at his work. He taps the chalk against his chin thoughtfully. He adds another line to the equation, steps back again. He sets the chalk down on the tray and turns to walk to his desk. He sits down heavily in the chair, picks up a coffee mug, and takes a sip. He makes a face - it's cold - and sets the mug down. He rubs his eyes with both hands, exhausted. He opens his laptop and the screen lights up his face."
+    },
+    {
+      "scene": "S02_grade_shock",
+      "seed": 520,
+      "frames": 241,
+      "fps": 24,
+      "t2i_prompt": "young man staring at laptop screen in a dim lab, screen glow illuminating surprised face, open mouth, messy desk with papers and coffee mug, whiteboard with equations behind, late night atmosphere, dramatic lighting, realistic cinematic",
+      "i2v_prompt": "Close-up of his face lit by the laptop screen. His eyes widen as he reads. He blinks hard and leans closer to the screen. He sits back and takes off his glasses, rubs them on his hoodie, puts them back on and stares again. His mouth opens slightly. He points at the screen and mouths '100分?' He looks away from the screen at the empty room, then back at the screen. He scrolls up and down rapidly, checking and rechecking. He shakes his head slowly in disbelief."
+    },
+    {
+      "scene": "S03_corrections_found",
+      "seed": 540,
+      "frames": 289,
+      "fps": 24,
+      "t2i_prompt": "leaning into laptop screen intensely, finger pointing at displayed content, furrowed brow, disturbed expression, screen showing document with red highlights, harsh laptop glow on face, late night lab, realistic cinematic",
+      "i2v_prompt": "Medium shot over his shoulder showing the laptop screen. He scrolls slowly, stopping at sections highlighted in red. He leans in very close, squinting. He runs his finger along the screen tracing the corrected lines. He sits up straight suddenly, a look of realization on his face. He gestures at the screen with both hands as if arguing: '这不是我写的！' He grabs his phone from the desk and holds it up, comparing something on the phone screen to the laptop screen. He sets the phone down slowly and stares into space, processing. He looks genuinely disturbed."
+    },
+    {
+      "scene": "S04_system_crash",
+      "seed": 560,
+      "frames": 265,
+      "fps": 24,
+      "t2i_prompt": "sitting at laptop in dark lab, fingers typing rapidly on keyboard, tense expression, laptop screen showing error messages, messy desk, whiteboard in background, dramatic shadows, flickering fluorescent light, realistic cinematic",
+      "i2v_prompt": "Medium shot of him typing rapidly on the keyboard, composing something. He hits enter and waits. The screen flashes red briefly. He frowns and types again. The screen flickers. He slams his palm on the desk in frustration. He gets up and walks to the light switch on the wall. He flips it off and on - the lights flicker but stay on. He walks back to the laptop. The screen is now black with rapidly scrolling green text, like code. He watches it, mouth slightly open. He reaches out to touch the screen hesitantly."
+    },
+    {
+      "scene": "S05_lights_out_locked",
+      "seed": 580,
+      "frames": 241,
+      "fps": 24,
+      "t2i_prompt": "dark lab room lit only by laptop emergency red glow, young man standing frozen near the door, hand on doorknob, tense silhouette, red light casting dramatic shadows, laptop screen showing red text on black, thriller horror atmosphere, cinematic",
+      "i2v_prompt": "Wide shot. The room goes dark - only the laptop screen remains lit, now glowing red. He stands up. He walks cautiously to the door. He grabs the handle and pulls - nothing. He pulls harder, rattling the door. He turns the lock and tries again - still won't open. He backs away from the door slowly, his eyes fixed on the laptop. The screen pulses with red light. He holds his hands up slightly, palms out, a defensive gesture. He takes a slow step toward the laptop. The red text on screen shifts and changes. He stops a few feet from the desk, staring at the screen."
+    },
+    {
+      "scene": "S06_red_message",
+      "seed": 600,
+      "frames": 241,
+      "fps": 24,
+      "t2i_prompt": "young man standing in dark lab, laptop screen casting red glow, hands at sides, staring at screen with tense expression, red text reflected in his glasses, dramatic chiaroscuro lighting, cinematic horror atmosphere",
+      "i2v_prompt": "Medium shot of him standing in front of the laptop. The red text on screen reflects in his glasses. He reads silently, his expression shifting from fear to confusion to curiosity. He takes a step closer to the laptop. He reaches out slowly and touches the screen. He pulls his hand back quickly. He looks around the dark lab, then back at the screen. He slowly sits down in the chair. He cracks his knuckles and places his hands on the keyboard. He types something hesitantly. He hits enter and waits, watching the screen."
+    },
+    {
+      "scene": "S07_puzzle_appears",
+      "seed": 620,
+      "frames": 385,
+      "fps": 24,
+      "t2i_prompt": "mathematical puzzle projected onto a whiteboard in a dark room, laptop projecting the image from the desk, young man holding chalk standing in front of the board, reading the projected puzzle, dramatic beam of projector light, chalk dust in air, cinematic",
+      "i2v_prompt": "Medium shot. The whiteboard now shows a complex puzzle projected from the laptop. He picks up a piece of white chalk from the tray. He reads the puzzle from top to bottom, moving his head slightly. He writes a short line on the board, then stops. He tilts his head, thinking. He erases it with his hand and writes something different. He paces slowly in front of the board, looking at it from different angles. He returns to the board and starts writing more confidently now. Chalk squeaks as he fills the upper left quadrant of the board with equations."
+    },
+    {
+      "scene": "S08_solving_fever",
+      "seed": 640,
+      "frames": 289,
+      "fps": 24,
+      "t2i_prompt": "half the whiteboard filled with chalk equations, young man mid-write with chalk, intense focused expression, chalk dust floating in projector beam, scattered chalk pieces on floor, messy hair running hand through it, cinematic dramatic lighting",
+      "i2v_prompt": "Medium shot, the whiteboard is now about half full. He writes rapidly, chalk moving across the board in long strokes. He finishes a section and steps back quickly, scanning what he's written. He nods once firmly. He picks up a different colored chalk and underlines a key equation. He writes more, filling the lower half. Sweat glistens on his forehead. He pushes his glasses up with his wrist (hands covered in chalk dust). He writes the final line of the solution and draws a box around it. He tosses the chalk onto the tray, not even looking."
+    },
+    {
+      "scene": "S09_solved_drawer",
+      "seed": 660,
+      "frames": 313,
+      "fps": 24,
+      "t2i_prompt": "young man standing back from a completely filled whiteboard, proud exhausted expression, arms crossed, chalk dust on clothes and face, whiteboard covered in equations with circled final answer, laptop projecting on desk, drawer of desk visibly open, cinematic",
+      "i2v_prompt": "Medium shot. He stands back from the fully-solved whiteboard, hands on his hips. He looks at the complete solution with a tired grin. A mechanical CLICK sound comes from the desk. He turns sharply toward the sound. He walks to the desk and looks down at a drawer that has slid open on its own. He reaches in and pulls out a small glowing USB device. He holds it up to the light, turning it over in his fingers. He looks from the USB to the laptop and back. He plugs the USB into the laptop. The screen flashes and the room lights shift to a cool blue."
+    },
+    {
+      "scene": "S10_holograms",
+      "seed": 680,
+      "frames": 337,
+      "fps": 24,
+      "t2i_prompt": "dark lab transformed with floating blue holographic geometric shapes, mathematical projections in 3D space, young man standing in center looking upward at the holograms, awed expression, sci-fi atmosphere, blue light illuminating face and space, cinematic",
+      "i2v_prompt": "Wide shot of the lab now filled with floating blue holographic projections. Geometric shapes, mathematical graphs, and data visualizations float in the air. He stands in the center, slowly turning in a circle, taking it all in. He reaches out a hand toward a nearby hologram but stops short of touching it. He walks around a 3D graph, studying it from all sides. He points at one part of a hologram, then traces a path through the air connecting it to another. He walks to the whiteboard, picks up chalk, and starts copying elements from the holograms onto the board, working fast."
+    },
+    {
+      "scene": "S11_coding",
+      "seed": 700,
+      "frames": 385,
+      "fps": 24,
+      "t2i_prompt": "sitting at desk in lab, typing on laptop keyboard rapidly, multiple code windows open on screen, lab now lit with blue ambient light from holograms, intense focused expression, fingers on keyboard in motion, energy drink can nearby, cinematic",
+      "i2v_prompt": "Medium shot close on him at the laptop. His fingers fly across the keyboard, typing code. He finishes a block and immediately alt-tabs to another window. He reads something, backspaces, and rewrites. He grabs a scrap of paper, scribbles a formula, types it in. He runs the code. A terminal window pops up showing compilation output. He drums his fingers nervously while waiting. A progress bar appears: 30%, 45%, 67%. He leans back slightly, eyes fixed on the progress. 84%, 91%. He holds his breath."
+    },
+    {
+      "scene": "S12_result_reveal",
+      "seed": 720,
+      "frames": 361,
+      "fps": 24,
+      "t2i_prompt": "laptop screen displaying beautiful mathematical fractal visualization, young man leaning forward looking at screen, face lit by the colorful display, awed expression, blue holograms still floating faintly in background, magical atmosphere, cinematic",
+      "i2v_prompt": "Close-up pulling back to medium shot. The laptop screen shows a stunning animated fractal visualization. He stares at it, mesmerized. The fractal rotates and zooms, revealing more detail. He points at the screen and turns as if to say something to someone, but remembers he's alone. He looks back at the screen. A simple message appears at the bottom of the fractal: 'You understand.' He reads it. He sits back slowly in his chair and lets out a long exhale. He takes off his glasses and wipes his eyes with the back of his hand. He puts his glasses back on and smiles softly at the screen."
+    },
+    {
+      "scene": "S13_door_opens",
+      "seed": 740,
+      "frames": 313,
+      "fps": 24,
+      "t2i_prompt": "lab door slowly opening, golden warm morning light streaming through the crack into the dark room, young man standing near the desk with backpack on, holding laptop under one arm, looking back at the solved whiteboard one last time, beautiful light contrast, cinematic",
+      "i2v_prompt": "Medium shot. A loud CLUNK - the door unlocks. He stands up slowly from the desk. He closes his laptop and puts it in his backpack. He unplugs the USB device and holds it in his hand, looking at it. He puts it in his pocket. He walks toward the door, steps through, and pushes it open wider. Golden morning light floods into the dark lab, illuminating the chalk-covered whiteboard. He stops in the doorway and turns back. He looks at the whiteboard, the desk, the scattered papers. He smiles once, a small private smile. He turns and walks out, the door clicking shut behind him."
+    },
+    {
+      "scene": "S14_campus_sunrise",
+      "seed": 760,
+      "frames": 409,
+      "fps": 24,
+      "t2i_prompt": "young man sitting on a wooden campus bench at sunrise, golden sunlight filtering through autumn trees, laptop open on his lap, USB device plugged in, peaceful content expression, dewy grass, warm golden hour glow, birds in trees, cinematic heartwarming photography",
+      "i2v_prompt": "Medium shot sitting on a bench at dawn. Golden sunrise light filters through the trees, creating warm dappled patterns. He sits with his laptop open on his lap, the USB plugged in. He reads something on screen and smiles gently. He types a short response. He looks up from the screen at the sunrise spreading across the campus. The sky is pink and gold. He takes a deep breath of fresh morning air. A bird chirps nearby - he glances toward the sound, then back at the sunrise. He closes the laptop partway but doesn't shut it. He pulls out the USB, looks at it one last time with a warm expression, and puts it back in his pocket. He leans back on the bench, his face bathed in golden light. The camera slowly pulls back as he watches the sunrise, at peace."
+    }
+  ]
+}

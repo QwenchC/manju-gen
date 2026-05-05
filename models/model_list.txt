@@ -1,0 +1,26 @@
+# 这是模型清单说明，不是下载链接
+# 模型文件需要手动下载并放置到 ComfyUI 对应目录
+
+## T2I（文生图 - Z-Image Turbo）
+unet/z_image_turbo_bf16.safetensors
+clip/qwen_3_4b.safetensors
+vae/ae.safetensors  # Lumina2 架构 VAE
+
+## I2V（图生视频 - LTX 2.3）
+checkpoints/ltx-2.3-22b-distilled-fp8.safetensors
+clip/gemma_3_12B_it_fp4_mixed.safetensors
+vae/ae.safetensors               # 与 T2I 共用
+vae/ltxv_audio_vae.safetensors   # 音频 VAE
+
+## 推荐下载源
+# Kijai 的 HuggingFace 仓库提供了优化的 fp8/fp16 版本：
+# https://huggingface.co/Kijai/Z-Image-Turbo-fp16
+# https://huggingface.co/Kijai/LTX-Video-fp16
+# https://huggingface.co/Kijai/Lumina2-CLIP
+# https://huggingface.co/Kijai/Lumina2-models
+# https://huggingface.co/Kijai/LTX-Video-models
+
+## 硬件要求（GPU 显存）
+# T2I 阶段：最低 6GB，推荐 12GB+
+# I2V 阶段：最低 16GB，推荐 24GB+
+# 测试环境：RTX 5090
